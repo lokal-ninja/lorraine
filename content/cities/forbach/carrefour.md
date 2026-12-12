@@ -1,5 +1,5 @@
 ---
 title: "Carrefour"
 url: /forbach/carrefour/
-shop: supermarché
+shop: commodité
 ---
